@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>THENIX International | Calisthenics Coaching</title>
+<meta name="description" content="THENIX International — personalized calisthenics coaching, skill development and bodyweight training.">
+<style>
+:root {
+  --bg:#101010;
+  --panel:#191919;
+  --panel2:#222;
+  --text:#f5f5f5;
+  --muted:#aaa;
+  --accent:#d69b45;
+  --line:#303030;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:#101010f2;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{max-width:1150px;margin:auto;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-weight:900;letter-spacing:2px;font-size:19px}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:13px;color:#ccc}
+nav a:hover,.text-link:hover{color:var(--accent)}
+.hero{max-width:1150px;margin:auto;padding:90px 5% 65px;min-height:440px;display:flex;align-items:center}
+.hero-content{max-width:760px}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:3px;font-weight:bold;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.05;margin:18px 0}
+h1 span,.accent{color:var(--accent)}
+.hero p{max-width:650px;color:#bbb;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;padding:12px 20px;border-radius:5px;background:var(--accent);color:#151515;font-weight:bold;border:1px solid var(--accent)}
+.btn.secondary{background:transparent;color:var(--text);border-color:#555}
+.btn:hover{filter:brightness(1.1)}
+section{padding:65px 5%}
+.container{max-width:1150px;margin:auto}
+.section-heading{max-width:720px;margin-bottom:30px}
+.section-heading h2{font-size:clamp(27px,4vw,39px);line-height:1.2;margin:9px 0 12px}
+.section-heading p,.muted{color:var(--muted)}
+.country-box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px;margin:0 auto 35px;max-width:900px}
+.country-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:17px}
+.country-option{display:block;text-align:left;background:var(--panel2);border:1px solid #444;border-radius:8px;padding:18px;color:var(--text)}
+.country-option:hover{border-color:var(--accent)}
+.country-option strong{display:block;font-size:18px;margin-bottom:5px}
+.country-option small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p,.card li{color:#bbb;font-size:14px}
+.card ul{padding-left:19px;margin-top:10px}
+.price{font-size:27px;font-weight:bold;color:var(--accent);margin:12px 0}
+.price small{font-size:13px;color:var(--muted);font-weight:normal}
+table{width:100%;border-collapse:collapse;margin-top:15px;font-size:14px}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--accent);font-weight:bold}
+td{color:#ddd}
+.table-wrap{overflow-x:auto}
+.note{background:#211d16;border-left:3px solid var(--accent);padding:15px 18px;border-radius:4px;color:#ddd;margin-top:18px;font-size:14px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.level{margin-top:18px}
+.level h3{color:var(--accent);font-size:17px;margin-bottom:8px}
+.level ul{padding-left:20px;color:#ccc}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:15px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{color:#bbb;margin-top:10px;font-size:14px}
+label{display:block;font-size:14px;color:#ddd;margin:13px 0 6px}
+input,select,textarea{width:100%;padding:12px;background:#111;color:white;border:1px solid #444;border-radius:5px}
+input:focus,select:focus,textarea:focus{outline:1px solid var(--accent);border-color:var(--accent)}
+textarea{min-height:100px;resize:vertical}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:15px;margin:18px 0}
+legend{padding:0 7px;color:var(--accent);font-weight:bold}
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.check{display:flex;align-items:flex-start;gap:9px;margin:5px 0;color:#ccc;font-size:13px}
+.check input{width:auto;margin-top:5px;accent-color:var(--accent)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}
+.full{grid-column:1/-1}
+.small{font-size:12px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 5%;color:#999;text-align:center;font-size:13px}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+@media(max-width:700px){
+ .nav{align-items:flex-start;flex-direction:column}
+ nav{gap:12px}
+ .hero{padding-top:65px;min-height:380px}
+ .grid,.two-col,.country-options{grid-template-columns:1fr}
+ .form-grid{grid-template-columns:1fr}
+ .full{grid-column:auto}
+ section{padding:48px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="nav">
+  <a class="logo" href="#home">THENIX<span>.</span>INT</a>
+  <nav>
+   <a href="#coaching">Coaching</a>
+   <a href="#plans">Training Plans</a>
+   <a href="#sessions">Sessions</a>
+   <a href="#about">About</a>
+   <a href="#faq">FAQs</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow">Strength · Skill · Discipline</div>
+  <h1>Build strength.<br><span>Master movement.</span></h1>
+  <p>Welcome to THENIX International. Personalized calisthenics coaching, structured training plans and skill development for athletes at different stages of their journey.</p>
+  <div class="actions">
+   <a class="btn" href="#country">Explore Coaching</a>
+   <a class="btn secondary" href="#about">Meet Your Coach</a>
+  </div>
+ </div>
+</section>
+
+<section id="country">
+ <div class="container">
+  <div class="country-box">
+   <div class="eyebrow">Choose your region</div>
+   <h2>Where are you training from?</h2>
+   <p class="muted">Choose your location to jump to the relevant pricing information. The services and coaching details are shared across the website.</p>
+   <div class="country-options">
+    <a class="country-option" href="#international-prices">
+     <strong>International Client</strong>
+     <small>View USD prices and international payment information →</small>
+    </a>
+    <a class="country-option" href="#zambia-prices">
+     <strong>Zambian Client</strong>
+     <small>View ZMW prices and local payment information →</small>
+    </a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="coaching">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Our services</div>
+   <h2>Choose Your Coaching</h2>
+   <p>Different athletes need different kinds of support. Choose the service that matches your goals, experience and preferred way of training.</p>
+  </div>
+  <div class="grid">
+   <article class="card">
+    <h3>Personal Calisthenics Coaching</h3>
+    <p>Ongoing coaching for athletes who want guidance towards specific calisthenics skills. Includes training direction, video reviews, form corrections and progressions.</p>
+    <ul><li>Maximum two skills in the base package.</li><li>Additional skills can be added at the listed extra price.</li><li>Progress depends on consistency, ability and training circumstances.</li></ul>
+   </article>
+   <article class="card">
+    <h3>Form Coaching</h3>
+    <p>For athletes who want to improve their execution, technique and movement quality through video review and corrections.</p>
+   </article>
+   <article class="card">
+    <h3>Bodyweight Physique Coaching</h3>
+    <p>Guidance for athletes whose goal is to develop their physique through bodyweight training and structured exercise.</p>
+   </article>
+   <article class="card">
+    <h3>Individual Training Plans</h3>
+    <p>Customized training plans designed around your level and goals. You receive the plan and follow it independently.</p>
+   </article>
+   <article class="card">
+    <h3>Online Personal Training</h3>
+    <p>Direct online instruction and coaching for an agreed period. Sessions and arrangements are discussed before starting.</p>
+   </article>
+   <article class="card">
+    <h3>In-Person Personal Training</h3>
+    <p>One-on-one training with direct instruction, demonstrations and technique guidance, subject to location and availability.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="monthly-prices">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Ongoing support</div>
+   <h2>Monthly Coaching Packages</h2>
+   <p>Choose the coaching service that best matches the kind of support you need.</p>
+  </div>
+  <div class="table-wrap">
+   <table>
+    <thead><tr><th>Service</th><th>International (USD)</th><th>Zambia (ZMW)</th></tr></thead>
+    <tbody>
+     <tr><td>Personal Calisthenics Coaching</td><td>$100 / month</td><td>K1,200</td></tr>
+     <tr><td>Additional skill above two</td><td>+$15</td><td>+K100</td></tr>
+     <tr><td>Form Coaching</td><td>$50 / month</td><td>K700</td></tr>
+     <tr><td>Bodyweight Physique Coaching</td><td>$75 / month</td><td>K850</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="note">The Personal Calisthenics Coaching base price covers a maximum of two skills. Each additional skill costs the extra amount shown above. Diet planning is not included.</div>
+ </div>
+</section>
+
+<section id="plans">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Train independently</div>
+   <h2>Individual Training Plans</h2>
+   <p>Choose a customized plan based on the amount of training guidance you need. These are plans you purchase and follow independently, not ongoing personal coaching.</p>
+  </div>
+  <div class="table-wrap">
+   <table>
+    <thead><tr><th>Training plan</th><th>International (USD)</th><th>Zambia (ZMW)</th></tr></thead>
+    <tbody>
+     <tr><td>Single workout plan</td><td>$5</td><td>K100</td></tr>
+     <tr><td>Single skill-specific plan</td><td>$10</td><td>K150</td></tr>
+     <tr><td>7-day training plan</td><td>$15</td><td>K200</td></tr>
+     <tr><td>14-day training plan</td><td>$25</td><td>K270</td></tr>
+     <tr><td>4-week training plan</td><td>$40</td><td>K450</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="note"><strong>What's the difference?</strong> A single workout plan is one customized workout. A single skill-specific plan focuses on one chosen skill. Longer plans cover the stated training period. These purchases do not automatically include ongoing coaching or live sessions.</div>
+ </div>
+</section>
+
+<section id="sessions">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Direct instruction</div>
+   <h2>Personal Training Sessions</h2>
+   <p>These options are for clients who want direct instruction with the coach for a selected period. Scheduling is agreed together before training begins.</p>
+  </div>
+  <div class="two-col">
+   <article class="card" id="international-prices">
+    <h3>Online Personal Training</h3>
+    <p>Direct online instruction for clients training remotely.</p>
+    <div class="table-wrap"><table>
+     <thead><tr><th>Duration</th><th>USD</th><th>ZMW</th></tr></thead>
+     <tbody>
+      <tr><td>1 day</td><td>$10</td><td>K100</td></tr>
+      <tr><td>2 days</td><td>$20</td><td>K150</td></tr>
+      <tr><td>1 week</td><td>$45</td><td>K300</td></tr>
+      <tr><td>2 weeks</td><td>$85</td><td>K350</td></tr>
+      <tr><td>4 weeks</td><td>$100</td><td>K500</td></tr>
+     </tbody>
+    </table></div>
+   </article>
+   <article class="card" id="zambia-prices">
+    <h3>In-Person One-on-One Training</h3>
+    <p>Direct face-to-face training, subject to location and availability.</p>
+    <div class="table-wrap"><table>
+     <thead><tr><th>Duration</th><th>ZMW</th></tr></thead>
+     <tbody>
+      <tr><td>1 day</td><td>K250</td></tr>
+      <tr><td>2 days</td><td>K400</td></tr>
+      <tr><td>1 week</td><td>K800</td></tr>
+      <tr><td>2 weeks</td><td>K1,300</td></tr>
+      <tr><td>4 weeks</td><td>K2,500</td></tr>
+     </tbody>
+    </table></div>
+   </article>
+  </div>
+  <div class="note">In-person training availability depends on your location. Transport or other travel costs may be discussed separately where applicable. Clients outside the coach's usual area should request a quotation before booking.</div>
+ </div>
+</section>
+
+<section id="who">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Your starting point</div>
+   <h2>Who Is This Coaching For?</h2>
+   <p>THENIX International welcomes athletes at different stages of their calisthenics journey.</p>
+  </div>
+  <div class="grid">
+   <article class="card"><h3>Beginners</h3><p>For those learning the foundations, building strength, improving body control and developing their first skills.</p></article>
+   <article class="card"><h3>Intermediate Athletes</h3><p>For athletes who have established basic strength and want to improve technique, consistency and more challenging skills.</p></article>
+   <article class="card"><h3>Advanced Athletes</h3><p>For experienced athletes working towards demanding strength skills, refined technique and higher levels of control.</p></article>
+   <article class="card"><h3>Not Sure Where You Fit?</h3><p>You can explain your current abilities and goals in the inquiry form. The coach can help you identify a suitable service.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Skill development</div>
+   <h2>Calisthenics Skills</h2>
+   <p>These are examples of skills clients can identify in the inquiry form. Your current level and goals will help determine suitable progressions.</p>
+  </div>
+  <div class="two-col">
+   <div class="card level"><h3>Beginner</h3><ul>
+    <li>Elbow Lever</li><li>Frog Stand</li><li>Crow Pose</li><li>L-Sit</li><li>Bent-Arm Handstand</li><li>90-Degree Hold</li><li>Tuck Planche</li><li>Tuck Front Lever</li><li>Skin the Cat</li><li>Pike Push-Ups</li><li>Wall Handstand</li>
+   </ul></div>
+   <div class="card level"><h3>Intermediate</h3><ul>
+    <li>Handstand</li><li>Handstand Push-Ups</li><li>90-Degree Handstand Push-Ups</li><li>Human Flag</li><li>Muscle-Up</li><li>Back Lever</li><li>L-Sit to Handstand</li><li>Press to Handstand</li><li>Handstand Walking</li><li>Dragon Flag</li><li>Advanced Tuck Planche</li><li>Advanced Tuck Front Lever</li>
+   </ul></div>
+   <div class="card level"><h3>Advanced</h3><ul>
+    <li>Full Planche</li><li>Planche Push-Ups</li><li>Full Front Lever</li><li>Front Lever Pull-Ups</li><li>Maltese</li><li>Victorian</li><li>Hefesto</li><li>Dragon Planche</li><li>One-Arm Handstand</li><li>One-Arm Plank</li><li>90-Degree Push-Up</li><li>Planche Press</li><li>Full Front Lever Raises</li><li>Iron Cross</li><li>Full Back Lever</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="payment">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Payments and booking</div>
+   <h2>How Payment Works</h2>
+   <p>Payment arrangements depend on where you are located. Confirm the service, price and payment instructions with the coach before sending money.</p>
+  </div>
+  <div class="two-col">
+   <article class="card">
+    <h3>Clients in Zambia</h3>
+    <p>Local clients will use the agreed local payment system. Payment instructions will be shared directly during the booking process to make transactions convenient.</p>
+   </article>
+   <article class="card">
+    <h3>International Clients</h3>
+    <p>International payments are made through Western Union. Contact the coach to receive the correct receiving details and instructions before making a transfer.</p>
+    <details>
+     <summary>How does Western Union payment work?</summary>
+     <p>First, confirm your service and total price with the coach. The coach will provide the receiving information needed for your transfer. You then visit an available Western Union agent or use an eligible Western Union service in your country, enter the recipient details and complete the transfer. Keep your receipt and transfer reference, then share the payment confirmation privately with the coach. Availability, fees and transfer requirements vary by country.</p>
+    </details>
+   </article>
+  </div>
+  <div class="note">Do not send payment before confirming the service, price, recipient details and payment instructions directly with THENIX International.</div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Getting started</div>
+   <h2>Client Onboarding Process</h2>
+  </div>
+  <div class="grid">
+   <article class="card"><h3>01. Submit an inquiry</h3><p>Provide your contact information, current level and training goals through the inquiry form.</p></article>
+   <article class="card"><h3>02. Discuss your needs</h3><p>The coach reviews your information and discusses which service is appropriate.</p></article>
+   <article class="card"><h3>03. Confirm details</h3><p>Agree on the service, price, schedule and payment arrangements before starting.</p></article>
+   <article class="card"><h3>04. Begin training</h3><p>Once arrangements and payment are confirmed, you can begin your agreed coaching or training plan.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="policies">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Please read before booking</div>
+   <h2>Coaching Policies and Terms</h2>
+   <p>These guidelines help make expectations clear for both the coach and the client.</p>
+  </div>
+  <div class="card">
+   <h3>Before you begin</h3>
+   <ul>
+    <li>Confirm the service, price, schedule and payment arrangements before starting.</li>
+    <li>Coaching begins after the agreed payment and arrangements have been confirmed.</li>
+    <li>Clients should provide honest information about their current ability, training experience and relevant physical limitations.</li>
+    <li>Clients are responsible for training consistently and following agreed guidance responsibly.</li>
+    <li>Progress and results vary between individuals. No specific skill achievement or deadline is guaranteed.</li>
+    <li>Scheduling, rescheduling, missed sessions and any refund arrangements must be discussed and confirmed before purchase.</li>
+    <li>Transport or other travel costs for in-person coaching may be charged separately where applicable.</li>
+    <li>Diet planning is not included in the listed coaching services.</li>
+   </ul>
+   <p class="small" style="margin-top:15px">Any service-specific conditions will be explained and agreed with the client before payment.</p>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">About THENIX</div>
+   <h2>Training Built Around Progress</h2>
+   <p>THENIX International is a calisthenics coaching initiative focused on helping athletes develop strength, movement control and skill through structured bodyweight training.</p>
+  </div>
+  <div class="card">
+   <h3>About the Coach</h3>
+   <p>I'm Noor Mzanak, a Zambian calisthenics athlete and coach known as Endeavour. My coaching focuses on skill development, technique, progressive training and helping athletes work towards their individual goals.</p>
+   <p style="margin-top:12px">This section can be expanded with personal training photographs and verified coaching qualifications when they are available.</p>
+   <p class="small" style="margin-top:15px">Personal training photographs and certification details will be added in a future update. No stock photographs or i
