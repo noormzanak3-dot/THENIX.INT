@@ -380,3 +380,113 @@ hr{border:0;border-top:1px solid var(--line);margin:20px 0}
    <p>I'm Noor Mzanak, a Zambian calisthenics athlete and coach known as Endeavour. My coaching focuses on skill development, technique, progressive training and helping athletes work towards their individual goals.</p>
    <p style="margin-top:12px">This section can be expanded with personal training photographs and verified coaching qualifications when they are available.</p>
    <p class="small" style="margin-top:15px">Personal training photographs and certification details will be added in a future update. No stock photographs or i
+mages will be used.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="payment">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">PAYMENT INFORMATION</div>
+      <h2>Simple payment options.</h2>
+      <p>Payment arrangements are available for local and international clients.</p>
+    </div>
+    <div class="payment-grid">
+      <div class="payment">
+        <h3>Local Payments</h3>
+        <p>Zambian clients can contact the coach to arrange an available local payment method and receive payment instructions.</p>
+      </div>
+      <div class="payment">
+        <h3>Western Union</h3>
+        <p>International clients can use Western Union where available. Contact the coach first for transfer details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  
+<section id="contact" class="about">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">START YOUR JOURNEY</div>
+      <h2>Let's work towards your goals.</h2>
+      <p>Complete this form so we can understand your training needs.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Get in touch</h3>
+        <p>Coach: Noor Mzanak</p>
+        <p>Email: <a href="mailto:noormzanak3@gmail.com">noormzanak3@gmail.com</a></p>
+        <p>WhatsApp: +260 953 779 241</p>
+        <p>Submit your details and your enquiry will be prepared in WhatsApp.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="sendWhatsApp(event)">
+        <label for="name">Full name</label>
+        <input id="name" required placeholder="Enter your full name">
+
+        <label for="phone">WhatsApp number (include country code)</label>
+        <input id="phone" type="tel" required placeholder="Example: +260...">
+
+        <label for="country">Country of residence</label>
+        <input id="country" required placeholder="Enter your country">
+
+        <label for="age">Age (optional)</label>
+        <input id="age" type="number" min="10" max="100" placeholder="Your age">
+
+        <label for="email">Email address (optional)</label>
+        <input id="email" type="email" placeholder="Enter your email">
+
+        <label for="service">Service you are interested in</label>
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>Online Personal Training</option>
+          <option>In-Person One-on-One Training</option>
+          <option>Individual Training Plan</option>
+          <option>Personal Calisthenics Coaching</option>
+          <option>Form Coaching</option>
+          <option>Bodyweight Physique Coaching</option>
+          <option>Not sure - I need guidance</option>
+        </select>
+
+        <label for="level">Current training level</label>
+        <select id="level" required>
+          <option value="">Select your level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+
+        <label for="experience">How long have you been training?</label>
+        <input id="experience" placeholder="Example: 6 months, 2 years">
+
+        <label for="skills">Skills you can currently perform</label>
+        <textarea id="skills" placeholder="List the calisthenics skills you can currently perform"></textarea>
+
+        <label for="days">How many days per week can you train?</label>
+        <select id="days">
+          <option value="">Select days</option>
+          <option>1-2 days</option>
+          <option>3-4 days</option>
+          <option>5-6 days</option>
+          <option>Every day</option>
+        </select>
+
+        <label for="goals">What skills or goals do you want to achieve?</label>
+        <textarea id="goals" required placeholder="Describe your main training goals"></textarea>
+
+        <label for="priority">Your number one priority</label>
+        <input id="priority" placeholder="Which skill or goal matters most?">
+
+        <label for="limitations">Injuries, limitations or other important information (optional)</label>
+        <textarea id="limitations" placeholder="Tell us anything that may affect your training"></textarea>
+
+        <button type="submit" class="btn">Send Enquiry via WhatsApp</button>
+        <p id="form-message" style="margin-top:12px;font-size:12px;color:var(--muted)"></p>
+      </form>
+    </div>
+  </div>
+</section>
+  
